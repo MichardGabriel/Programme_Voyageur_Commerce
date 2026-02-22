@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="go.js"></script>
+    <title>Problème du voyageur de commerce</title>
+</head>
+<body>
+  <marquee>Résolution du Problème de Voyageur de commerce</marquee>
+  <form id="matrice">
+    <label for="matrixSize">Taille du tableau :</label>
+    <input type="number" id="matrixSize" min="2" value="8" required>
+    <input type="button" value="Générer le tableau" onclick="genererTableau()">
+
+    <input type="button" value="Calcul" onclick="calcul()">
+  </form>
+    <br/>
+  
+  <div id="tableauContainer"></div>
+  <h1>Le meilleur chemin est: <span id="meilleurChemin"></span>
+      <h1/>
+      <h1>La valeur de la meilleure distance est: <span id="meilleurDistance"></span>
+        <h1/>
+  
+
+  <div id="myDiagramDiv" style="width: 1000px; height: 600px;"></div>
+
+
+  
+  <script src="tableau.js"></script>
+  
+</body>
+</html>

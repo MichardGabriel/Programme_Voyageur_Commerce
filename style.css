@@ -1,0 +1,47 @@
+
+#vide{
+
+    background-color: rgb(49, 44, 44);
+}
+table {
+    border-collapse: collapse;
+  }
+  
+  table, th, td {
+    border: 1px solid black;
+    padding: 5px;
+    text-align: center;
+    
+  }
+  
+  th {
+    background-color: #ccc;
+    font-weight: bold;
+  }
+  h2{
+    text-align: center;
+  }
+ 
+  form{
+    margin-bottom: 10px;
+  }
+
+  input[type=button]{
+    background-color: rgb(35, 221, 206);
+    border-radius: 10px;
+    margin: 10px;
+  }
+  input[type=number]{
+    text-align: center;
+    border-radius: 8px;
+    width: 50px;
+    background-color: rgb(35, 221, 206);
+  }
+  input[type=button]:hover{
+    transform: perspective(15px);
+    color: blue;
+  }
+
+  #hidevalue{
+    display: none;
+  }
